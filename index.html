@@ -1,212 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chakradhara Rao Kotturu | Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #0f172a;
-      --fg: #e2e8f0;
-      --accent: #38bdf8;
-      --secondary: #1e293b;
-      --text-muted: #94a3b8;
-      --link: #60a5fa;
-      --highlight: #3b82f6;
-    }
-
-    body.light {
-      --bg: #ffffff;
-      --fg: #1e293b;
-      --accent: #2563eb;
-      --secondary: #f1f5f9;
-      --text-muted: #64748b;
-      --link: #1d4ed8;
-      --highlight: #3b82f6;
-    }
-
-    body {
-      margin: 0;
-      font-family: 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      transition: background 0.3s, color 0.3s;
-    }
-
-    header {
-      background: var(--secondary);
-      text-align: center;
-      padding: 60px 20px 30px;
-      position: relative;
-    }
-
-    .profile-pic {
-      width: 120px;
-      height: 120px;
-      border-radius: 50%;
-      object-fit: cover;
-      margin-bottom: 20px;
-      border: 3px solid var(--accent);
-    }
-
-    header h1 {
-      font-size: 2.5em;
-      margin: 0;
-    }
-
-    header p {
-      font-size: 1.2em;
-      color: var(--text-muted);
-    }
-
-    .btn {
-      display: inline-block;
-      margin-top: 20px;
-      background: var(--highlight);
-      color: white;
-      padding: 12px 24px;
-      border-radius: 6px;
-      text-decoration: none;
-      transition: background 0.3s;
-    }
-
-    .btn:hover {
-      background: var(--link);
-    }
-
-    .theme-toggle {
-      position: absolute;
-      top: 20px;
-      right: 20px;
-      background: none;
-      color: var(--fg);
-      border: 2px solid var(--fg);
-      padding: 6px 10px;
-      border-radius: 5px;
-      cursor: pointer;
-    }
-
-    section {
-      padding: 60px 20px;
-      max-width: 1000px;
-      margin: auto;
-    }
-
-    h2 {
-      color: var(--accent);
-      border-bottom: 2px solid var(--secondary);
-      padding-bottom: 10px;
-      margin-bottom: 20px;
-    }
-
-    .project, .skill, .experience-item, .education-item {
-      background: var(--secondary);
-      padding: 20px;
-      border-radius: 8px;
-      margin-bottom: 20px;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-    }
-
-    .project h3, .skill h3, .experience-item h3, .education-item h3 {
-      margin-top: 0;
-      color: var(--link);
-    }
-
-    .project a {
-      display: inline-block;
-      margin-top: 10px;
-      color: var(--accent);
-    }
-
-    a {
-      color: var(--accent);
-    }
-
-    footer {
-      text-align: center;
-      padding: 30px 20px;
-      background: var(--bg);
-      color: var(--text-muted);
-    }
-  </style>
-  <script>
-    window.onload = () => {
-      const toggle = document.getElementById('theme-toggle');
-      toggle.onclick = () => {
-        document.body.classList.toggle('light');
-        toggle.textContent = document.body.classList.contains('light') ? 'Dark' : 'Light';
-      };
-    };
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chakradhara Rao Kotturu | AI security and threat detection</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5ff;--card:#fff;--ink:#1b1740;--mute:#5d5986;--hero:#24146b;--violet:#5b3df5;--mint:#4ff0c0;--coral:#ff8a70;--sun:#ffd166;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#100c2a;--card:#1c1644;--ink:#efedff;--mute:#b2addb;--violet:#a793ff}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:var(--violet);font-weight:600}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:66rem;margin:auto;padding:0 1.25rem}
+header{background:radial-gradient(circle at 85% 10%,#6c3cf0,transparent 55%),var(--hero);color:#fff;padding:1.25rem 0 4rem}
+nav{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:flex-end}
+nav a,header .links a{color:#fff;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center;margin-top:2.5rem}
+.hero img{width:7.5rem;height:7.5rem;border-radius:50%;object-fit:cover;border:4px solid var(--mint)}
+h1{font-size:clamp(2.3rem,5.5vw,3.8rem);margin:1rem 0}
+.links{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;margin-top:1.5rem}
+header .links .btn{background:var(--mint);color:#140b45;padding:.7rem 1.3rem;border-radius:2rem}
+.feed{background:#ffffff14;border:1px solid #ffffff33;border-radius:1.25rem;padding:1.25rem}
+.feed div{display:flex;justify-content:space-between;gap:1rem;background:#140b45;border-left:5px solid var(--c);border-radius:.5rem;padding:.8rem 1rem;margin-top:.75rem}
+.feed code{color:var(--c)}
+h2{font-size:1.9rem;margin:3.5rem 0 1.25rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.25rem}
+.card{background:var(--card);border-radius:1.25rem;padding:1.5rem;border-top:6px solid var(--c,var(--violet))}
+.card p{margin:.6rem 0 0}
+small{color:var(--mute);font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tags span{border:1px solid var(--violet);border-radius:2rem;padding:.15rem .75rem;font-size:.85rem}
+.row{display:grid;grid-template-columns:13rem 1fr;gap:1.5rem;padding:1.25rem 0;border-top:1px solid #8884}
+.row p{margin:.3rem 0}
+footer{padding:4rem 0 2rem;color:var(--mute)}
+@media (max-width:45rem){.hero,.row{grid-template-columns:1fr}.row{gap:.4rem}}
+</style>
 </head>
 <body>
-  <header>
-    <img src="profile.jpg" alt="Profile Picture" class="profile-pic" />
-    <h1>Chakradhara Rao Kotturu</h1>
-    <p>Cybersecurity Enthusiast | Developer </p>
-    <a href="resume.pdf" class="btn" download>Download Resume</a>
-    <button id="theme-toggle" class="theme-toggle">Light</button>
-  </header>
-
-  <section id="about">
-    <h2>About Me</h2>
-    <div class="experience-item">
-      <p>I'm a graduate student passionate about cybersecurity, software development, and building secure systems. I enjoy automating tasks, exploring ethical hacking, and solving problems through clean code and modern tools.</p>
-    </div>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skill">
-      <h3>Languages & Tools</h3>
-      <p>Python, Bash, C++, SQL, Git, Docker, Azure, AWS, Nmap, Wireshark, Burp Suite, Linux, Windows Server</p>
-    </div>
-    <div class="skill">
-      <h3>Domains</h3>
-      <p>Network Security, Penetration Testing, Vulnerability Assessment, Incident Response, DevSecOps</p>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="project">
-      <h3>Intrusion Detection System with ML</h3>
-      <p>Python-based ML model for detecting threats with 86% accuracy. Built using Scikit-learn and visualized alerts via a custom dashboard.</p>
-      <a href="https://github.com/yourusername/ids-ml" target="_blank">View on GitHub</a>
-    </div>
-    <div class="project">
-      <h3>Advanced E-commerce Web App</h3>
-      <p>Full-stack e-commerce platform with Flask and MySQL. Includes secure user auth, order management, and role-based access.</p>
-      <a href="https://github.com/yourusername/ecommerce-app" target="_blank">View on GitHub</a>
-    </div>
-    <div class="project">
-      <h3>Cryptography using PKI</h3>
-      <p>Implemented secure message exchange with PKI. Used OpenSSL to manage certificates and verify digital signatures.</p>
-      <a href="https://github.com/yourusername/pki-crypto" target="_blank">View on GitHub</a>
-    </div>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <div class="education-item">
-      <h3>New York Institute of Technology, Vancouver</h3>
-      <p>Master’s in Cybersecurity (Expected 2026)</p>
-    </div>
-    <div class="education-item">
-      <h3>Swami Vivekananda Institute of Technology, Hyderabad</h3>
-      <p>B.Tech. in Electronics & Communication Engineering (2023)</p>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:kotturuchakradharao@gmail.com">kotturuchakradharao@gmail.com</a></p>
-    <p>LinkedIn: <a href="https://linkedin.com/in/chakradhara-rao-kotturu" target="_blank">chakradhara-rao-kotturu</a></p>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 Chakradhara Rao Kotturu. All rights reserved.</p>
-  </footer>
+<header><div class="wrap">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a></nav>
+<div class="hero">
+<div>
+<img src="profile.jpg" alt="Chakradhara Rao Kotturu">
+<h1>Chakradhara Rao Kotturu</h1>
+<p>I detect threats with Python, machine learning and well-tuned rules. MS Cybersecurity graduate in Vancouver, now focusing on AI security: prompt injection, data leakage and AI agent threats.</p>
+<div class="links"><a class="btn" href="resume.pdf" download>Download resume</a><a href="mailto:kotturuchakradhararao@gmail.com">Email me</a><a href="https://linkedin.com/in/chakradhara-rao-kotturu">LinkedIn</a><a href="https://github.com/chakradhar-rao-kotturu">GitHub</a></div>
+</div>
+<div class="feed">
+<h3>Attacks I simulated and wrote rules for</h3>
+<div style="--c:var(--coral)">Brute force login<code>T1110</code></div>
+<div style="--c:var(--sun)">Port scan<code>T1046</code></div>
+<div style="--c:var(--mint)">Suspicious PowerShell<code>T1059.001</code></div>
+<p>From my home Wazuh lab, mapped to MITRE ATT&amp;CK.</p>
+</div>
+</div>
+</div></header>
+<main class="wrap">
+<h2 id="projects">Projects</h2>
+<div class="grid">
+<article class="card"><h3>ML network intrusion detection</h3><small>January to April 2026</small><p>Random Forest and SVM models trained on NSL-KDD to detect DoS, probe, R2L and U2R attacks, compared with signature-based detection.</p></article>
+<article class="card" style="--c:var(--coral)"><h3>Home SOC lab</h3><small>Personal project</small><p>Wazuh SIEM with Windows and Ubuntu endpoints, Sysmon forwarding, custom rules, a dashboard and an incident report.</p></article>
+<article class="card" style="--c:var(--mint)"><h3>Log analyzer and brute-force detector</h3><small>Personal project</small><p>Python script that parses SSH logs, flags IPs over a failed-login threshold and exports CSV reports.</p></article>
+<article class="card" style="--c:var(--sun)"><h3>Web app penetration testing</h3><small>January to April 2025</small><p>Found SQL injection, XSS and broken access control in Juice Shop and DVWA, with CVSS ratings and fixes.</p></article>
+<article class="card" style="--c:var(--coral)"><h3>Homomorphic encryption</h3><small>May to August 2025</small><p>Paillier cryptosystem in Python, benchmarked against plaintext operations.</p></article>
+<article class="card" style="--c:var(--mint)"><h3>Shellshock assessment</h3><small>November to December 2025</small><p>Simulated the vulnerability in isolated Docker containers, analyzed payloads and documented mitigations.</p></article>
+</div>
+<h2 id="skills">Skills</h2>
+<div class="grid">
+<div class="card"><h3>Detection and ML</h3><div class="tags"><span>Random Forest</span><span>SVM</span><span>Model evaluation</span><span>Detection rules</span><span>Alert tuning</span><span>MITRE ATT&amp;CK</span></div></div>
+<div class="card" style="--c:var(--coral)"><h3>Security</h3><div class="tags"><span>Threat modelling</span><span>OWASP Top 10</span><span>Secure SDLC</span><span>Incident triage</span><span>Threat hunting</span><span>Encryption</span></div></div>
+<div class="card" style="--c:var(--mint)"><h3>Code and tools</h3><div class="tags"><span>Python</span><span>Java</span><span>C++</span><span>SQL</span><span>Bash</span><span>PowerShell</span><span>Wazuh</span><span>Splunk</span><span>Sentinel</span><span>Snort</span><span>Wireshark</span><span>Burp Suite</span><span>Docker</span></div></div>
+</div>
+<h2 id="experience">Experience</h2>
+<div class="row"><small>January to May 2026</small><div><h3>Cybersecurity consultant intern, VAN NYIT Cybersecurity Consultancy</h3><p>Helped design and harden a secure collaboration platform for Paideia Mundi NeuroSystems Institute: threat modelling, alerting requirements, security testing and user guidelines.</p></div></div>
+<div class="row"><small>October 2023 to August 2024</small><div><h3>Junior data analyst, RELFOOD E-Catering</h3><p>Cleaned and validated datasets and analyzed operational data for trends and discrepancies.</p></div></div>
+<div class="row"><small>May to August 2022</small><div><h3>Web development intern, Raise Digital</h3><p>Built responsive web apps, improving client site performance and engagement by about 20%, and worked on secure API integrations.</p></div></div>
+<h2 id="education">Education</h2>
+<div class="row"><small>August 2026</small><div><h3>MS Cybersecurity, New York Institute of Technology</h3><p>GPA 3.81/4.0, With Distinction</p></div></div>
+<div class="row"><small>July 2023</small><div><h3>BEng Electronics and Communication, Swami Vivekananda Institute of Technology</h3></div></div>
+</main>
+<footer class="wrap">© 2026 Chakradhara Rao Kotturu</footer>
 </body>
 </html>
